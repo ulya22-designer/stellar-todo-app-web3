@@ -29,6 +29,7 @@ CDQDQ5S3NLXH3WCU4AVYF3LPNJQCSDQUASWZ4EPJQD3MMTYQMTNZVSYKK
 
 ## Screenshots
 ### Transaction Success
-<img width="1336" height="421" alt="image" src="https://github.com/user-attachments/assets/f4858e81-1260-49ee-a155-8c1b7da7de3b" />
+<img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/384e1196-4c49-4c66-8772-0a10fcc04260" />
+
 
 
