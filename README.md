@@ -1,22 +1,34 @@
-# Soroban Project
+# Web3 To-Do List on Stellar
 
-## Project Structure
+## Description
 
-This repository uses the recommended structure for a Soroban project:
+This project is a decentralized To-Do List application built using Soroban smart contracts on the Stellar blockchain.
 
-```text
-.
-├── contracts
-│   └── hello_world
-│       ├── src
-│       │   ├── lib.rs
-│       │   └── test.rs
-│       └── Cargo.toml
-├── Cargo.toml
-└── README.md
-```
+## Features
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+* Add task
+* Complete task
+* Delete task
+* Data stored on blockchain
+
+## Smart Contract ID
+
+CDQDQ5S3NLXH3WCU4AVYF3LPNJQCSDQUASWZ4EPJQD3MMTYQMTNZVSYKK
+
+## Tech Stack
+
+* Soroban
+* Rust
+* Stellar Testnet
+
+## How to Run
+
+1. Deploy contract
+2. Use CLI to invoke functions
+3. Add and fetch tasks
+
+## Screenshots
+### Transaction Success
+<img width="1336" height="421" alt="image" src="https://github.com/user-attachments/assets/f4858e81-1260-49ee-a155-8c1b7da7de3b" />
+
+
